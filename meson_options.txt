@@ -1,0 +1,6 @@
+option('fast_unaligned_access', type: 'combo', choices: ['auto', 'true', 'false'], value: 'auto',
+  description: 'TUKLIB_FAST_UNALIGNED_ACCESS: auto guesses from the CPU like upstream CMake')
+option('clmul_crc', type: 'boolean', value: true,
+  description: 'x86: carryless-multiplication CRC with runtime CPU detection (XZ_CLMUL_CRC)')
+option('arm64_crc32', type: 'boolean', value: true,
+  description: 'ARM64: CRC32 instructions with runtime CPU detection (XZ_ARM64_CRC32)')
